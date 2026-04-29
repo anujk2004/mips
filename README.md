@@ -1,0 +1,1 @@
+A high-performance 6-stage pipelined MIPS processor designed in Verilog. This implementation extends the standard architecture by incorporating a dedicated Register Read (RR) stage to handle operand fetching as a distinct phase in the pipeline.
